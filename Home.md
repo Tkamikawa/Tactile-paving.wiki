@@ -23,7 +23,7 @@ class is {back_ground, stripe, dot}
 
 <br>
 
-If paving are sometimes hard to detect with cane like this, this application will be helpful.
+If paving are hard to detect with cane like this, this application will be helpful.
 
 <br>
 
