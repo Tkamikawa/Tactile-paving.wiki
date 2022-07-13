@@ -23,4 +23,8 @@ class is {back_ground, stripe, dot}
 
 <br>
 
+If paving are sometimes hard to detect with cane like this, this application will be helpful.
+
+<br>
+
 <img width="618" alt="スクリーンショット 2022-07-13 12 47 07" src="https://user-images.githubusercontent.com/68373086/178646891-96059095-def7-44fd-ada1-1ca4b591926c.png">
